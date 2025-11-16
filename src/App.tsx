@@ -1,0 +1,1 @@
+import React from 'react';export default function App(){return <div style={{padding:'40px',fontSize:'24px'}}>Mini Product Dashboard (TS Build OK)</div>;}
